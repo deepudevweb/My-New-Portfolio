@@ -281,7 +281,7 @@ export const defaultPortfolioData: PortfolioData = {
     {
       id: "3",
       title: "Ai NewsLetter With Stock Updates Within 24 Hours",
-      liveUrl: "https://t.me/cvjobhunter_bot",
+      liveUrl: "https://zealous-aqua-dhk0cazdgv.edgeone.app/",
       description: "Real-time AI-powered newsletter automation using GUMLOOP to aggregate stock market news, generate summaries with GPT-4, and distribute via Telegram and email within 24 hours. Integrated multiple news APIs for comprehensive coverage.",
       category: "automation",
       techStack: ["N8N", "Telegram Bot API", "OCR", "AI Matching"],
