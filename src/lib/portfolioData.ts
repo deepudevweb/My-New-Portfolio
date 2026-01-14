@@ -279,6 +279,15 @@ export const defaultPortfolioData: PortfolioData = {
       image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&h=400&fit=crop",
     },
     {
+      id: "2",
+      title: "Ai Telegram Support Bot Using N8N",
+      liveUrl: "https://t.me/ai_support_xyz_bot",
+      description: "AI-powered Telegram support bot built with N8N, featuring automated responses, user interaction tracking, and seamless integration with backend services.",
+      category: "automation",
+      techStack: ["N8N", "Telegram Bot API", "OCR", "AI Matching"],
+      image: "https://png.pngtree.com/thumb_back/fh260/background/20241019/pngtree-abstract-low-poly-style-of-artificial-intelligence-chatbot-robot-with-text-image_16417999.jpg",
+    },
+    {
       id: "3",
       title: "Ai NewsLetter With Stock Updates Within 24 Hours",
       liveUrl: "https://zealous-aqua-dhk0cazdgv.edgeone.app/",
