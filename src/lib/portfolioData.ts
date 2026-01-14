@@ -284,7 +284,7 @@ export const defaultPortfolioData: PortfolioData = {
       liveUrl: "https://t.me/ai_support_xyz_bot",
       description: "AI-powered Telegram support bot built with N8N, featuring automated responses, user interaction tracking, and seamless integration with backend services.",
       category: "automation",
-      techStack: ["N8N", "Telegram Bot API", "OCR", "AI Matching"],
+      techStack: ["N8N", "Telegram Bot API", "Groq Api", "Answers Like GPT"],
       image: "https://png.pngtree.com/thumb_back/fh260/background/20241019/pngtree-abstract-low-poly-style-of-artificial-intelligence-chatbot-robot-with-text-image_16417999.jpg",
     },
     {
@@ -293,7 +293,7 @@ export const defaultPortfolioData: PortfolioData = {
       liveUrl: "https://zealous-aqua-dhk0cazdgv.edgeone.app/",
       description: "Real-time AI-powered newsletter automation using GUMLOOP to aggregate stock market news, generate summaries with GPT-4, and distribute via Telegram and email within 24 hours. Integrated multiple news APIs for comprehensive coverage.",
       category: "automation",
-      techStack: ["N8N", "Telegram Bot API", "OCR", "AI Matching"],
+      techStack: ["N8N", "OCR", "Scraping", "AI Summarization", "Perplexity Sonar"],
       image: "https://ik.imagekit.io/spqh165wc/PROJECTS%20UI/Screenshot%202025-12-28%20060935.png?updatedAt=1766930992214",
     },
     {
@@ -349,11 +349,11 @@ export const defaultPortfolioData: PortfolioData = {
     },
     {
       id: "9",
-      title: "AI Mythological Trailer - 50K+ Views",
+      title: "AI Mythological Trailer - 170K+ Views",
       description: "Epic mythological AI trailer featuring AI-generated characters, environments, and visual effects with cinematic storytelling.",
       category: "ai-video",
       techStack: ["Veo 3.1", "Sora 2", "MidJourney", "Pictory", "Nano Banana Pro"],
-      stats: "50K+ views",
+      stats: "170K+ views",
       liveUrl: "https://youtu.be/1lGply9lI6c?si=nv_bvetMpG5bhVMI",
       image: "https://ik.imagekit.io/spqh165wc/PROJECTS%20UI/WhatsApp%20Image%202025-12-28%20at%206.01.32%20AM.jpeg?updatedAt=1766930549255",
     },
