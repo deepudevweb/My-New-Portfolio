@@ -93,7 +93,7 @@ const Navbar = () => {
                 {link.name}
               </motion.a>
             ))}
-            <a href="https://ik.imagekit.io/spqh165wc/PROJECTS%20UI/Deepu's%20Cv%2026-27.pdf" download="Deepu_Resume.pdf">
+            <a href="https://ik.imagekit.io/spqh165wc/PROJECTS%20UI/Deepu's%20cv%2026-27%20updated.pdf?updatedAt=1779029157428" download="Deepu_Resume.pdf">
               <Button className="btn-cyber px-6 py-2 rounded-lg">
                 <Download className="w-4 h-4 mr-2" />
                 Resume
@@ -145,7 +145,7 @@ const Navbar = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.6 }}
                 >
-                  <a href="/Deepu_CV_26-27.pdf" download="Deepu_Resume.pdf">
+                  <a href="https://ik.imagekit.io/spqh165wc/PROJECTS%20UI/Deepu's%20cv%2026-27%20updated.pdf?updatedAt=1779029157428" download="Deepu_Resume.pdf">
                     <Button className="btn-cyber px-8 py-3 rounded-lg text-lg">
                       <Download className="w-5 h-5 mr-2" />
                       Resume
